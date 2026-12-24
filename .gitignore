@@ -1,0 +1,25 @@
+# Local GNU Radio builds and test runs
+__pycache__/
+*.py[cod]
+*.grc~
+*.grc.bak
+.gnuradio/
+flowgraphs/**/transfer_output/
+flowgraphs/**/rf_transfer_output/
+flowgraphs/**/image_transfer_output/
+flowgraphs/**/bpsk_transmit.txt
+flowgraphs/**/bpsk_receive.txt
+flowgraphs/**/bpskfile5.py
+flowgraphs/**/b210_rf_test.py
+flowgraphs/**/b210_image_rf_v2.py
+flowgraphs/**/b210_image_file_direct*.py
+flowgraphs/**/*_epy_*.py
+flowgraphs/**/*.block.yml
+
+# Workstation files
+desktop.ini
+Thumbs.db
+.DS_Store
+.venv/
+.vscode/
+.idea/

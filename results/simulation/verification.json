@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "stage": "software BPSK image transfer",
+  "received_payload_bytes": 320,
+  "image_bytes": 207,
+  "packet_payload_bytes": 64,
+  "packets": 5,
+  "padding_bytes": 49,
+  "sha256": "6a28c8b677e37aaa88984cd72336ca752156ebf95fddf9bae4b2dd17903e8bde",
+  "matches_original_byte_for_byte": true,
+  "output_file": "received_image.svg"
+}
