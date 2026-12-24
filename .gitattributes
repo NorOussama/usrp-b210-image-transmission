@@ -1,0 +1,8 @@
+* text=auto
+*.grc text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.svg -text
+*.bin binary
+*.png binary
+*.pdf binary
